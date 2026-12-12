@@ -80,8 +80,8 @@ public class MethdDemo6 {
 
     public static double getSum(double[] score) {
         double sum = 0;
-        for (int i = 0; i < score.length; i++) {
-            sum += score[i];
+        for (double s : score) {
+            sum += s;
         }
         return sum;
     }
