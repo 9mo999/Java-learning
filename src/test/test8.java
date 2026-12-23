@@ -33,7 +33,7 @@ public class test8 {
     public static int getCount(int[] arr1, int[] arr2, int start, int end) {
         int count = 0;
         for (int i = 0; i < 5; i++) {
-            boolean flag = contains(arr2[i], arr1, 0, 4);
+            boolean flag = contains(arr2[i], arr1, start, end);
             if (flag) {
                 count++;
             }
