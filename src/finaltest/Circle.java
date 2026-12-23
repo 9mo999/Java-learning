@@ -22,9 +22,11 @@ public class Circle {
     public double getPI() {
         return PI;
     }
+
     public double getArea() {
         return PI * radii * radii;
     }
+
     public double getCircumference() {
         return 2 * PI * radii;
     }
