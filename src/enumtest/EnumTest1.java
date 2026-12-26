@@ -12,5 +12,6 @@ public class EnumTest1 {
             case CANCELLED->System.out.println("已取消");
             case COMPLETED->System.out.println("已完成");
         }
+        System.out.println(o);
     }
 }

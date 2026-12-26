@@ -7,5 +7,6 @@ public class FinalTest1 {
         System.out.println(c.getPI());
         System.out.println(c.getArea());
         System.out.println(c.getCircumference());
+        System.out.println(c);
     }
 }
